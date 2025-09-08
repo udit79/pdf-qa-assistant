@@ -22,7 +22,7 @@ An AI-powered PDF Question Answering system built with LangChain, ChromaDB/FAISS
 ## Installation
 
 1. Clone the repository:
-git clone https://github.com/yourusername/pdf-qa-assistant.git
+git clone https://github.com/udit79/pdf-qa-assistant.git
 
 2. Create a virtual environment:
 python -m venv venv
