@@ -1,4 +1,4 @@
-# PDF QA Assistant 📄🤖
+# PDF QA Assistant 
 
 An AI-powered PDF Question Answering system built with LangChain, ChromaDB/FAISS, and Streamlit.
 
